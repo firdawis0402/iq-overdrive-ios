@@ -1,4 +1,4 @@
-const CACHE = "iq-overdrive-v2";
+const CACHE = "iq-overdrive-v1";
 const ASSETS = [
   "./", "./index.html", "./styles.css", "./data.js", "./app.js",
   "./manifest.webmanifest", "./icons/icon-180.png", "./icons/icon-192.png",

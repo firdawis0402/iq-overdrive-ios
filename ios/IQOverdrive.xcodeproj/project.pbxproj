@@ -13,7 +13,6 @@
 		AA0000000000000000000004 /* web in Resources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000004 /* web */; };
 		AA0000000000000000000005 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000006 /* WebKit.framework */; };
 		AA0000000000000000000006 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000007 /* PrivacyInfo.xcprivacy */; };
-		AA0000000000000000000007 /* CocoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000008 /* CocoService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,7 +23,6 @@
 		BB0000000000000000000005 /* IQOverdrive.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IQOverdrive.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BB0000000000000000000006 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
 		BB0000000000000000000007 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		BB0000000000000000000008 /* CocoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CocoService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,7 +51,6 @@
 			children = (
 				BB0000000000000000000001 /* IQOverdriveApp.swift */,
 				BB0000000000000000000002 /* WebView.swift */,
-				BB0000000000000000000008 /* CocoService.swift */,
 				BB0000000000000000000003 /* Assets.xcassets */,
 				BB0000000000000000000004 /* web */,
 				BB0000000000000000000007 /* PrivacyInfo.xcprivacy */,
@@ -151,7 +148,6 @@
 			files = (
 				AA0000000000000000000001 /* IQOverdriveApp.swift in Sources */,
 				AA0000000000000000000002 /* WebView.swift in Sources */,
-				AA0000000000000000000007 /* CocoService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

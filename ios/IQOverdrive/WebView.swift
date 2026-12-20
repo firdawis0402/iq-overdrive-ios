@@ -11,7 +11,6 @@ struct WebView: UIViewRepresentable {
         configuration.defaultWebpagePreferences.allowsContentJavaScript = true
         configuration.preferences.javaScriptCanOpenWindowsAutomatically = false
         configuration.websiteDataStore = .default()
-        configuration.userContentController.add(context.coordinator, name: "coco")
 
         let webView = WKWebView(frame: .zero, configuration: configuration)
         webView.isOpaque = false
@@ -28,9 +27,8 @@ struct WebView: UIViewRepresentable {
 
     func updateUIView(_ uiView: WKWebView, context: Context) {}
 
-    final class Coordinator: NSObject, WKNavigationDelegate, WKScriptMessageHandler {
+    final class Coordinator: NSObject, WKNavigationDelegate {
         weak var webView: WKWebView?
-        private let cocoService = CocoService()
 
         func loadApp() {
             guard let webView = webView,
@@ -53,29 +51,6 @@ struct WebView: UIViewRepresentable {
 
         func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
             loadApp()
-        }
-
-        func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
-            guard message.name == "coco",
-                  let body = message.body as? [String: Any],
-                  let id = body["id"] as? String,
-                  let action = body["action"] as? String else {
-                return
-            }
-            let payload = body["payload"] as? [String: Any] ?? [:]
-            Task { [weak self] in
-                guard let self = self else { return }
-                var result = await self.cocoService.handle(action: action, payload: payload)
-                result["id"] = id
-                let jsonData = (try? JSONSerialization.data(withJSONObject: result, options: [])) ?? Data("{\"ok\":false,\"error\":\"序列化失败\"}".utf8)
-                var json = String(data: jsonData, encoding: .utf8) ?? "{}"
-                json = json.replacingOccurrences(of: "\u{2028}", with: "\\u2028")
-                    .replacingOccurrences(of: "\u{2029}", with: "\\u2029")
-                let script = "window.CocoNativeResult && window.CocoNativeResult(\(json));"
-                await MainActor.run {
-                    self.webView?.evaluateJavaScript(script, completionHandler: nil)
-                }
-            }
         }
     }
 }

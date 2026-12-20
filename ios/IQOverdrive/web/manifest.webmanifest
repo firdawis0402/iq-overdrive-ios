@@ -1,7 +1,7 @@
 {
   "name": "智域 IQ Overdrive · 极限脑力实验室",
   "short_name": "智域 IQ",
-  "description": "10 个高难度认知训练项目、9 维极限测评，以及可自行配置 API 的 Coco AI 脑力助手。",
+  "description": "10 个高难度认知训练项目与 9 维极限智商测评，适配 iPhone 并可离线运行。",
   "lang": "zh-CN",
   "start_url": "./index.html",
   "scope": "./",
