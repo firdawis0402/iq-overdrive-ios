@@ -119,6 +119,32 @@ METHOD=app-store TEAM_ID=你的TeamID BUNDLE_ID=com.yourname.iqoverdrive ./build
 
 随后通过 Xcode Organizer、Apple Configurator、Transporter 或 TestFlight 安装/分发。App Store / Ad Hoc 导出还需要在 Apple Developer 后台创建对应证书、App ID 和设备登记。
 
+## App Store 上架准备
+
+工程已为上架补充以下配置：
+
+- Bundle Identifier 已改为唯一值 `com.firdawis0402.iqoverdrive`；
+- 加入 `PrivacyInfo.xcprivacy` 隐私清单，声明不追踪、不收集数据、不使用需要声明原因的 API；
+- 设置 `ITSAppUsesNonExemptEncryption = NO`，应用不使用非豁免加密；
+- `AppStore/上架资料.md` 已包含名称、副标题、宣传文本、完整描述、关键词、分类、年龄分级、隐私问卷、审核备注与提交清单；
+- `docs/` 已包含可放到 GitHub Pages 的隐私政策、技术支持与应用主页；
+- `AppStore/screenshots/1290x2796/` 已包含 6.7 英寸 App Store 截图；
+- `.github/workflows/build-appstore-ipa.yml` 已准备签名 App Store IPA 并可选择直接上传 App Store Connect 的工作流。
+
+要真正提交 App Store，你本人必须完成 Apple Developer Program 付费会员注册与身份验证，并在 App Store Connect 创建 App 记录、接受相关协议、确认税务/协议信息。该步骤涉及付款和身份资料，必须由账号本人操作。
+
+成为付费开发者后，在 GitHub 仓库 Secrets 中配置以下值，即可运行 `Build and upload signed App Store IPA`：
+
+- `APPLE_TEAM_ID`
+- `APPLE_CERT_P12_BASE64`
+- `APPLE_CERT_PASSWORD`
+- `APPLE_PROFILE_BASE64`
+- `APP_STORE_CONNECT_API_KEY_BASE64`
+- `APP_STORE_CONNECT_KEY_ID`
+- `APP_STORE_CONNECT_ISSUER_ID`
+
+这些值由你在 Apple Developer 后台创建并只保存在 GitHub 加密 Secrets 中，不要发到聊天里。证书、描述文件和 API Key 准备好后，我可以继续帮你运行并检查上传日志。
+
 ## 已完成的验证
 
 - 390×844 CSS 像素、2× 设备像素比（模拟 iPhone 屏幕）截图检查：首页、训练场、测评页与各游戏均无横向溢出。

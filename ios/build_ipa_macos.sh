@@ -15,7 +15,7 @@ if [[ "$(uname -s)" != "Darwin" ]]; then
 fi
 
 TEAM_ID="${TEAM_ID:-}"
-BUNDLE_ID="${BUNDLE_ID:-com.example.iqoverdrive}"
+BUNDLE_ID="${BUNDLE_ID:-com.firdawis0402.iqoverdrive}"
 METHOD="${METHOD:-development}"
 
 if [[ -z "$TEAM_ID" ]]; then
