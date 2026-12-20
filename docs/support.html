@@ -13,7 +13,7 @@
 <main>
   <h1>技术支持</h1>
   <div class="meta">智域 IQ（IQ Overdrive） · 版本 1.0 · iOS 16.0 及以上</div>
-  <div class="card">智域 IQ 是一款完全离线的脑力训练与极限认知挑战应用，包含 10 个高难训练项目和 1 套 9 维综合测评。</div>
+  <div class="card">智域 IQ 是一款以离线为主的脑力训练与极限认知挑战应用，包含 10 个高难训练项目、1 套 9 维综合测评，以及可自行导入 API 的 Coco AI 脑力助手。</div>
 
   <h2>常见问题</h2>
   <p><strong>为什么不需要账号？</strong><br>所有训练与测评都能离线完成。成绩只保存在当前设备本地，应用不会要求注册或登录。</p>
@@ -21,6 +21,8 @@
   <p><strong>IQ 估值是医学测评吗？</strong><br>不是。所有分数用于益智挑战与娱乐参考，不构成临床、医学或心理诊断。</p>
   <p><strong>如何重新开始一次测评？</strong><br>进入“测评”页面，点击“开始极限测评”。中途退出不会保存本次未完成的进度。</p>
   <p><strong>为什么部分题目答错后还能查看解析？</strong><br>训练模式会在每题后显示解析；综合测评模式会关闭逐题解析，按照固定权重生成最终报告。</p>
+  <p><strong>如何配置 Coco AI？</strong><br>打开底部 Coco 页面，点击“API 设置”，填写你已有的 OpenAI Chat Completions 兼容服务的 Base URL、模型名称和 API Key，或导入包含 <code>base_url</code>、<code>model</code>、<code>api_key</code> 的 JSON 文件。开发者不提供共享密钥，聊天请求只从你的设备发送到你配置的服务。</p>
+  <p><strong>Coco 为什么提示跨域或连接失败？</strong><br>iPhone 原生版通过系统网络通道请求，不受浏览器跨域限制。请检查 HTTPS 地址、模型名称、API Key 有效性和账户额度；APK 或网页版可能受服务商 CORS 策略影响。</p>
 
   <h2>反馈问题</h2>
   <p>如果遇到闪退、页面显示异常、题目错误或有功能建议，请通过 GitHub Issues 提交，并注明 iPhone 型号、iOS 版本和问题描述：<br><a href="https://github.com/firdawis0402/iq-overdrive-ios/issues">https://github.com/firdawis0402/iq-overdrive-ios/issues</a></p>
