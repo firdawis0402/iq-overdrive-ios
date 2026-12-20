@@ -1,0 +1,17 @@
+{
+  "name": "智域 IQ Overdrive · 极限脑力实验室",
+  "short_name": "智域 IQ",
+  "description": "10 个高难度认知训练项目与 9 维极限智商测评，适配 iPhone 并可离线运行。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070c18",
+  "theme_color": "#070c18",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

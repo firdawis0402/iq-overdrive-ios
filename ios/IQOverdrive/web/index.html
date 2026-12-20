@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#070c18">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="智域 IQ">
+  <meta name="format-detection" content="telephone=no">
+  <title>智域 IQ Overdrive · 极限脑力实验室</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <main id="screen"></main>
+    <nav id="tabbar" aria-label="主导航">
+      <button class="tab active" data-view="home"><span class="ico">⌂</span><span>首页</span></button>
+      <button class="tab" data-view="test_intro"><span class="ico">◎</span><span>测评</span></button>
+      <button class="tab" data-view="training"><span class="ico">◆</span><span>训练</span></button>
+      <button class="tab" data-view="profile"><span class="ico">◷</span><span>档案</span></button>
+    </nav>
+  </div>
+  <div id="gameRoot"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>请在 Safari 设置中启用 JavaScript 后使用本应用。</noscript>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
